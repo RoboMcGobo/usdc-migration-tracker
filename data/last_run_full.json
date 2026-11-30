@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-11-29T15:27:23+00:00",
+ "fetched_at": "2026-11-30T18:59:41+00:00",
  "heights": {
   "noble": {
-   "24h": 65041291,
-   "7d": 64575377,
-   "sep1": 58251994
+   "24h": 65131498,
+   "7d": 64663419,
+   "sep1": 58251995
   },
   "injective": {
-   "24h": 193722099,
-   "7d": 192860182,
+   "24h": 193886186,
+   "7d": 193025553,
    "sep1": null
   }
  },
@@ -24,7 +24,7 @@
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
     "now": 86688021003,
-    "24h": 86688281003,
+    "24h": 86688021003,
     "7d": 86688281003,
     "sep1": 88910780269
    },
@@ -52,7 +52,7 @@
    "noble_escrow": {
     "now": 30468007178,
     "24h": 30468007178,
-    "7d": 30623479898,
+    "7d": 30468490288,
     "sep1": 35748785541
    }
   },
@@ -69,12 +69,12 @@
   },
   "babylon": {
    "errors": {},
-   "usdc_n": 504638737536,
+   "usdc_n": 504438740798,
    "usdc_n_src": "https://rest.cosmos.directory/babylon",
    "noble_escrow": {
-    "now": 504638737536,
-    "24h": 504638737536,
-    "7d": 504988040853,
+    "now": 504438740798,
+    "24h": 504438740798,
+    "7d": 504721233615,
     "sep1": 512267428288
    }
   },
@@ -82,7 +82,7 @@
    "errors": {},
    "usdc_n": 2062856908,
    "usdc_n_src": "https://rest.cosmos.directory/beezee",
-   "usdc_inj": 4555778232,
+   "usdc_inj": 4565428072,
    "usdc_inj_src": "https://rest.cosmos.directory/beezee",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-496",
@@ -90,13 +90,13 @@
    "noble_escrow": {
     "now": 2062856908,
     "24h": 2062856908,
-    "7d": 2094425390,
+    "7d": 2073726755,
     "sep1": 4179920572
    },
    "injective_escrow": {
-    "now": 4555778232,
-    "24h": 4588730068,
-    "7d": 4475886996
+    "now": 4565428072,
+    "24h": 4561322507,
+    "7d": 4466072624
    }
   },
   "bitbadges": {
@@ -144,34 +144,34 @@
   },
   "coreum": {
    "errors": {},
-   "usdc_n": 53775073190,
+   "usdc_n": 53767416110,
    "usdc_n_src": "https://rest.cosmos.directory/coreum",
    "noble_escrow": {
-    "now": 53775073190,
-    "24h": 53811364756,
-    "7d": 54281406579,
+    "now": 53767416110,
+    "24h": 53752819117,
+    "7d": 54258043580,
     "sep1": 56012932883
    }
   },
   "cosmoshub": {
    "errors": {},
-   "usdc_n": 411561097626,
+   "usdc_n": 411491140151,
    "usdc_n_src": "https://rest.cosmos.directory/cosmoshub",
-   "usdc_inj": 864801560756,
+   "usdc_inj": 864706977008,
    "usdc_inj_src": "https://rest.cosmos.directory/cosmoshub",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-1",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 411497575313,
-    "24h": 411515598955,
-    "7d": 413101159164,
+    "now": 411427617838,
+    "24h": 411428650033,
+    "7d": 413100322408,
     "sep1": 2312826975976
    },
    "injective_escrow": {
-    "now": 864801560756,
-    "24h": 864812156774,
-    "7d": 862583219294
+    "now": 864706977008,
+    "24h": 864695450240,
+    "7d": 866340320187
    }
   },
   "crescent": {
@@ -236,30 +236,30 @@
   },
   "dungeon": {
    "errors": {},
-   "usdc_n": 250012382,
+   "usdc_n": 238793446,
    "usdc_n_src": "https://rest.cosmos.directory/dungeon",
-   "usdc_inj": 7104879804,
+   "usdc_inj": 6951702555,
    "usdc_inj_src": "https://rest.cosmos.directory/dungeon",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-490",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 250012382,
-    "24h": 350229063,
+    "now": 238793446,
+    "24h": 238793446,
     "7d": 339061465,
     "sep1": 19947691017
    },
    "injective_escrow": {
-    "now": 7104879804,
-    "24h": 7175802539,
-    "7d": 7335211097
+    "now": 6951702555,
+    "24h": 7104879804,
+    "7d": 7134254978
    }
   },
   "dydx": {
    "errors": {},
-   "usdc_n": 60480649327465,
+   "usdc_n": 60479000832801,
    "usdc_n_src": "https://rest.cosmos.directory/dydx",
-   "usdc_inj": 60486627564989,
+   "usdc_inj": 60484702626013,
    "usdc_inj_src": "https://rest.cosmos.directory/dydx",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-258",
@@ -267,23 +267,23 @@
    "noble_escrow": {
     "now": 0,
     "24h": 0,
-    "7d": 13640707627207,
+    "7d": 2637597457959,
     "sep1": 73583894954695
    },
    "injective_escrow": {
-    "now": 60486627564989,
-    "24h": 60543551022728,
-    "7d": 48252593653060
+    "now": 60484979070325,
+    "24h": 60488423826999,
+    "7d": 59171925139986
    }
   },
   "dymension": {
    "errors": {},
-   "usdc_n": 270844284773,
+   "usdc_n": 270835807181,
    "usdc_n_src": "https://rest.cosmos.directory/dymension",
    "noble_escrow": {
-    "now": 270844284773,
-    "24h": 270944144182,
-    "7d": 272956816655,
+    "now": 270835807181,
+    "24h": 270835807181,
+    "7d": 272949529933,
     "sep1": 322799871942
    }
   },
@@ -408,17 +408,17 @@
    "injective_escrow": {
     "now": 13243038173,
     "24h": 13243038173,
-    "7d": 15215085260
+    "7d": 14808499582
    }
   },
   "injective": {
    "errors": {},
-   "usdc_n": 205361905829,
+   "usdc_n": 196932346146,
    "usdc_n_src": "https://rest.cosmos.directory/injective",
    "noble_escrow": {
-    "now": 205354672521,
-    "24h": 205139066436,
-    "7d": 199643562049,
+    "now": 196925112838,
+    "24h": 205156686618,
+    "7d": 199642389882,
     "sep1": 947151169553
    }
   },
@@ -552,10 +552,10 @@
   },
   "lava": {
    "errors": {},
-   "usdc_n": 17522073333,
+   "usdc_n": 17522072444,
    "usdc_n_src": "https://rest.cosmos.directory/lava",
    "noble_escrow": {
-    "now": 17522073333,
+    "now": 17522072444,
     "24h": 17522073333,
     "7d": 17522080084,
     "sep1": 17648989245
@@ -574,7 +574,7 @@
   },
   "mantrachain": {
    "errors": {},
-   "usdc_n": 55361612964,
+   "usdc_n": 55354711079,
    "usdc_n_src": "https://rest.cosmos.directory/mantrachain",
    "usdc_inj": 0,
    "usdc_inj_src": "https://rest.cosmos.directory/mantrachain",
@@ -582,8 +582,8 @@
    "inj_channel_counterparty": "channel-363",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 55361612964,
-    "24h": 55361612964,
+    "now": 55354711079,
+    "24h": 55349271662,
     "7d": 55379180686,
     "sep1": 64936540366
    },
@@ -643,7 +643,7 @@
   },
   "neutron": {
    "errors": {},
-   "usdc_n": 664113590854,
+   "usdc_n": 659943739010,
    "usdc_n_src": "https://rest.cosmos.directory/neutron",
    "usdc_inj": 1358226313319,
    "usdc_inj_src": "https://rest.cosmos.directory/neutron",
@@ -651,15 +651,15 @@
    "inj_channel_counterparty": "channel-177",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 665073960702,
-    "24h": 665474494495,
-    "7d": 1425064459900,
+    "now": 660904108858,
+    "24h": 664636283359,
+    "7d": 926561704309,
     "sep1": 3423104342275
    },
    "injective_escrow": {
     "now": 1358226313319,
     "24h": 1358226313319,
-    "7d": 610195142234
+    "7d": 1108196142234
    }
   },
   "nibiru": {
@@ -724,23 +724,23 @@
   },
   "osmosis": {
    "errors": {},
-   "usdc_n": 5637000842076,
+   "usdc_n": 5616638424220,
    "usdc_n_src": "https://rest.cosmos.directory/osmosis",
-   "usdc_inj": 2259198300432,
+   "usdc_inj": 2288486163460,
    "usdc_inj_src": "https://rest.cosmos.directory/osmosis",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-8",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 5636911064313,
-    "24h": 5728460810716,
-    "7d": 6015387593600,
+    "now": 5616548646457,
+    "24h": 5632177678813,
+    "7d": 6195145045926,
     "sep1": 12828632594869
    },
    "injective_escrow": {
-    "now": 2259198300432,
-    "24h": 2256569044213,
-    "7d": 1919865353648
+    "now": 2288486163460,
+    "24h": 2262870065905,
+    "7d": 1709230088544
    }
   },
   "paxi": {
@@ -756,7 +756,7 @@
   },
   "persistence": {
    "errors": {},
-   "usdc_n": 1361567362,
+   "usdc_n": 1178382388,
    "usdc_n_src": "https://rest.cosmos.directory/persistence",
    "usdc_inj": 0,
    "usdc_inj_src": "https://rest.cosmos.directory/persistence",
@@ -764,9 +764,9 @@
    "inj_channel_counterparty": "channel-82",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 1361557777,
-    "24h": 1359557777,
-    "7d": 1296959831,
+    "now": 1178372803,
+    "24h": 1160871132,
+    "7d": 1298310591,
     "sep1": 2199666806
    },
    "injective_escrow": {
@@ -900,8 +900,8 @@
    },
    "injective_escrow": {
     "now": 68877078,
-    "24h": 20617078,
-    "7d": 257347078
+    "24h": 68877078,
+    "7d": 20617078
    }
   },
   "saga": {
@@ -917,7 +917,7 @@
   },
   "secretnetwork": {
    "errors": {},
-   "usdc_n": 98997971141,
+   "usdc_n": 98998748113,
    "usdc_n_src": "https://rest.lavenderfive.com:443/secretnetwork",
    "usdc_inj": 0,
    "usdc_inj_src": "https://rest.lavenderfive.com:443/secretnetwork",
@@ -925,8 +925,8 @@
    "inj_channel_counterparty": "channel-88",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 98997971141,
-    "24h": 99003204353,
+    "now": 98998748113,
+    "24h": 98997971141,
     "7d": 99071283574,
     "sep1": 113476516047
    },
@@ -939,7 +939,7 @@
   "sei": {
    "errors": {
     "usdc_n": [
-     "https://rest.cosmos.directory/sei: HTTPError HTTP Error 500: Internal Server Error",
+     "https://rest.cosmos.directory/sei: unexpected body",
      "https://rest.sei-apis.com: HTTPError HTTP Error 500: Internal Server Error",
      "https://rest.lavenderfive.com:443/sei: HTTPError HTTP Error 500: Internal Server Error",
      "https://sei-api.polkachu.com: HTTPError HTTP Error 500: Internal Server Error"
@@ -1053,44 +1053,44 @@
   },
   "terra": {
    "errors": {},
-   "usdc_n": 4422760248,
+   "usdc_n": 4409340862,
    "usdc_n_src": "https://rest.cosmos.directory/terra",
-   "usdc_inj": 101066619055,
+   "usdc_inj": 101724889092,
    "usdc_inj_src": "https://rest.cosmos.directory/terra",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-497",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 5054501856,
-    "24h": 5043426889,
-    "7d": 6028046368,
+    "now": 5041082470,
+    "24h": 5054501856,
+    "7d": 6012208122,
     "sep1": 118389684861
    },
    "injective_escrow": {
-    "now": 101066619055,
-    "24h": 101258932910,
-    "7d": 98262675633
+    "now": 101724889092,
+    "24h": 101066619055,
+    "7d": 98622391963
    }
   },
   "terra2": {
    "errors": {},
-   "usdc_n": 50705206927,
+   "usdc_n": 49130540702,
    "usdc_n_src": "https://rest.cosmos.directory/terra2",
-   "usdc_inj": 1533228244729,
+   "usdc_inj": 1541425771037,
    "usdc_inj_src": "https://rest.cosmos.directory/terra2",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-151",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 51704727848,
-    "24h": 51413014859,
-    "7d": 85527747379,
+    "now": 50130061623,
+    "24h": 51465597016,
+    "7d": 75742130555,
     "sep1": 1839130784167
    },
    "injective_escrow": {
-    "now": 1533228244729,
-    "24h": 1549357759303,
-    "7d": 1619120143034
+    "now": 1541425771037,
+    "24h": 1534671699283,
+    "7d": 1639391284288
    }
   },
   "titan": {
@@ -1152,7 +1152,7 @@
   },
   "xion": {
    "errors": {},
-   "usdc_n": 65448251285,
+   "usdc_n": 65438241285,
    "usdc_n_src": "https://rest.cosmos.directory/xion",
    "usdc_inj": 0,
    "usdc_inj_src": "https://rest.cosmos.directory/xion",
@@ -1160,9 +1160,9 @@
    "inj_channel_counterparty": "channel-387",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 65448251285,
-    "24h": 65453251285,
-    "7d": 67552181614,
+    "now": 65438241285,
+    "24h": 65438241285,
+    "7d": 66835963798,
     "sep1": 68268366381
    },
    "injective_escrow": {
@@ -1194,23 +1194,23 @@
   },
   "zigchain": {
    "errors": {},
-   "usdc_n": 16016286314,
-   "usdc_n_src": "https://rest.cosmos.directory/zigchain",
-   "usdc_inj": 33030659477,
-   "usdc_inj_src": "https://rest.cosmos.directory/zigchain",
+   "usdc_n": 16797924553,
+   "usdc_n_src": "https://zigchain-api.polkachu.com",
+   "usdc_inj": 43036209816,
+   "usdc_inj_src": "https://zigchain-api.polkachu.com",
    "inj_channel_state_chain_side": "STATE_OPEN",
    "inj_channel_counterparty": "channel-456",
    "inj_channel_state_injective_side": "STATE_OPEN",
    "noble_escrow": {
-    "now": 16016286314,
-    "24h": 16215567127,
-    "7d": 15937621736,
+    "now": 17177861868,
+    "24h": 16037044450,
+    "7d": 15868645705,
     "sep1": 309191057304
    },
    "injective_escrow": {
-    "now": 33030659477,
-    "24h": 32030812064,
-    "7d": 32790866333
+    "now": 43037840160,
+    "24h": 33144773350,
+    "7d": 75144449977
    }
   },
   "xpla": {
@@ -1222,14 +1222,14 @@
   }
  },
  "totals": {
-  "noble_total_escrow": 7864298122049,
-  "noble_usdc_supply": 11507078385204,
-  "injective_usdc_supply": 75205897778000,
-  "injective_total_escrow": 69161645945148,
-  "noble_total_escrow_24h": 7956192173527,
-  "injective_usdc_supply_24h": 75292569276590,
-  "noble_total_escrow_7d": 22679561246512,
-  "injective_usdc_supply_7d": 62608830550732,
+  "noble_total_escrow": 7830374171164,
+  "noble_usdc_supply": 11476381656839,
+  "injective_usdc_supply": 75576505732495,
+  "injective_total_escrow": 69669049412806,
+  "noble_total_escrow_24h": 7858176790041,
+  "injective_usdc_supply_24h": 75210268080745,
+  "noble_total_escrow_7d": 11346644223715,
+  "injective_usdc_supply_7d": 73819457685854,
   "noble_total_escrow_sep1": 98404949971037
  }
 }
