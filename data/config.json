@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T02:07:15+00:00",
- "registry_commit": "faa9bfb64c9d3fc2ee2384216180c39a3e66e24c",
+ "generated_at": "2026-12-03T07:01:03+00:00",
+ "registry_commit": "c4d98a8494126d7811a59a45ea176cf2d5cdb493",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
@@ -896,7 +896,7 @@
     "https://haqq.api.onenov.xyz",
     "https://haqq-api.polkachu.com"
    ],
-   "explorer": "https://ping.pub/haqq",
+   "explorer": "https://mintscan.io/haqq/",
    "route": "direct",
    "noble_channel": "channel-32",
    "chain_channel_to_noble": "channel-4",
@@ -1718,7 +1718,7 @@
     "https://oraichain-mainnet-api.itrocket.net",
     "https://orai-api.polkachu.com"
    ],
-   "explorer": "https://scan.orai.io",
+   "explorer": "https://mintscan.io/oraichain/",
    "route": "direct",
    "noble_channel": null,
    "usdc_n_denom": null,
@@ -2621,7 +2621,7 @@
     "https://terraclassic-mainnet-lcd.autostake.com:443",
     "https://api-lunc-lcd.binodes.com"
    ],
-   "explorer": "https://finder.terra-classic.hexxagon.io/",
+   "explorer": "https://mintscan.io/terra-classic/",
    "route": "direct",
    "noble_channel": "channel-149",
    "chain_channel_to_noble": "channel-113",
@@ -2930,7 +2930,7 @@
     "https://api.zigchain.nodestake.org",
     "https://zigchain-api.stakeandrelax.net"
    ],
-   "explorer": "https://app.range.org/address/zigchain/zigchain",
+   "explorer": "https://mintscan.io/zigchain/",
    "route": "direct",
    "noble_channel": "channel-175",
    "chain_channel_to_noble": "channel-3",
