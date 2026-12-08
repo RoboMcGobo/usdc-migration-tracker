@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T19:04:55+00:00",
- "registry_commit": "40b9c4cd63071f9097979234127b9db974ad7889",
+ "generated_at": "2026-12-08T18:09:27+00:00",
+ "registry_commit": "9a611c55f78d1a4ba7cf512365860b47ad79be41",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
@@ -1954,7 +1954,6 @@
     "https://rest.planq.network",
     "https://planq.api.m.stavr.tech",
     "https://api.planq.nodestake.org",
-    "https://planq-api.kynraze.com",
     "https://api.planq.indonode.net",
     "https://api.planq.roomit.xyz",
     "https://planq.api.skynodejs.net",
