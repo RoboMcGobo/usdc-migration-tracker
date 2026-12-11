@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T20:42:56+00:00",
- "registry_commit": "a96da9911ac69d7a5ab97b4f7795dfe32a4b090c",
+ "generated_at": "2026-12-11T23:18:30+00:00",
+ "registry_commit": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
@@ -670,7 +670,6 @@
     "http://dymension.mainnet.api.noders.team:42317",
     "https://dymension-mainnet-lcd.autostake.com:443",
     "https://rest.lavenderfive.com:443/dymension",
-    "https://dymension-api.kynraze.com",
     "https://m-dymension.api.utsa.tech",
     "https://api-dymension.nodeist.net",
     "https://dymension.api.m.stavr.tech",
@@ -1716,7 +1715,8 @@
     "https://oraichain-rest.publicnode.com",
     "https://orai-rest.owallet.io",
     "https://oraichain-mainnet-api.itrocket.net",
-    "https://orai-api.polkachu.com"
+    "https://orai-api.polkachu.com",
+    "https://oraichain-api.kynraze.com"
    ],
    "explorer": "https://mintscan.io/oraichain/",
    "route": "direct",
