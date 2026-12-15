@@ -236,6 +236,9 @@ def main():
     # retired / deprecated chains: shown but excluded from the tracked set (edit data/retired.json)
     rp = os.path.join(REPO, 'data', 'retired.json')
     cfg['retired'] = json.load(open(rp)) if os.path.exists(rp) else {}
+    # chains whose Noble-path USDC denom is now backed by USDC.inj: USDC.n is read from Noble escrow, not denom supply (edit data/wrapped.json)
+    wp = os.path.join(REPO, 'data', 'wrapped.json')
+    cfg['wrapped'] = json.load(open(wp)) if os.path.exists(wp) else {}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(cfg, open(OUT, 'w'), indent=1)
     print('wrote', OUT)

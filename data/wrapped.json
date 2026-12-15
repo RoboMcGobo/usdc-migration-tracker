@@ -1,0 +1,3 @@
+{
+  "dydx": "The dYdX Chain v9.9 upgrade added the x/canonicalusdc module, which keeps the chain's existing USDC denom and moves its backing from Noble USDC to USDC.inj. The bank supply of that denom therefore no longer measures Noble USDC. USDC.n here is the balance of Noble's escrow account for the dYdX channel, which reached zero on November 24, 2026."
+}
