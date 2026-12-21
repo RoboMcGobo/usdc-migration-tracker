@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T12:00:16+00:00",
- "registry_commit": "1272e2600e84517771b3b64b3e8e6b1599e1a8a8",
+ "generated_at": "2026-12-21T14:58:35+00:00",
+ "registry_commit": "d0bc32327f5c0102bd258ba9cb145f06b52fd021",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
@@ -2528,7 +2528,6 @@
     "https://sunrise-mainnet-api.denodes.xyz",
     "https://sunrise.api.decentrio.ventures",
     "https://sunrise-api.synergynodes.com",
-    "https://sunrise.api.m.anode.team",
     "https://sunrise-api.stakeandrelax.net",
     "https://sunrise.blocksync.me/api",
     "https://api-sunrise.winnode.xyz",
