@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T14:58:35+00:00",
- "registry_commit": "d0bc32327f5c0102bd258ba9cb145f06b52fd021",
+ "generated_at": "2026-12-22T13:52:37+00:00",
+ "registry_commit": "e2b6258ff67b92aa127d0f10284fddad5a5a6cd6",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
@@ -42,7 +42,7 @@
     "https://agoric-api.stakeandrelax.net",
     "https://lcd.agoric.bronbro.io:443"
    ],
-   "explorer": "https://agoric.explorers.guru",
+   "explorer": "https://www.mintscan.io/agoric",
    "route": "direct",
    "noble_channel": "channel-21",
    "chain_channel_to_noble": "channel-62",
@@ -294,7 +294,7 @@
     "https://bitbadges_mainnet_api.chain.whenmoonwhenlambo.money",
     "https://bitbadges-api.polkachu.com"
    ],
-   "explorer": "https://www.mintscan.io/bitbadges",
+   "explorer": "https://explorer.bitbadges.io/BitBadges%20Mainnet",
    "route": "direct",
    "noble_channel": "channel-158",
    "chain_channel_to_noble": "channel-2",
@@ -694,7 +694,7 @@
     "https://rollapp.rest.cumulo.com.es",
     "https://dymension-mainnet-api.crouton.digital"
    ],
-   "explorer": "https://www.mintscan.io/dymension",
+   "explorer": "https://staking-explorer.com/explorer/dymension",
    "route": "direct",
    "noble_channel": "channel-62",
    "chain_channel_to_noble": "channel-6",
@@ -1646,7 +1646,7 @@
     "https://omniflix-rest.publicnode.com",
     "https://mainnet.omniflix.api.srv.stakr.space"
    ],
-   "explorer": "https://www.mintscan.io/omniflix",
+   "explorer": "https://atomscan.com/omniflixhub",
    "route": "direct",
    "noble_channel": "channel-44",
    "chain_channel_to_noble": "channel-38",
@@ -2145,7 +2145,7 @@
     "https://regen-rest.publicnode.com",
     "https://regen-api.polkachu.com"
    ],
-   "explorer": "https://ezstaking.app/regen",
+   "explorer": "https://www.mintscan.io/regen",
    "route": "direct",
    "noble_channel": "channel-83",
    "chain_channel_to_noble": "channel-165",
