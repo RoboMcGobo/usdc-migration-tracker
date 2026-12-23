@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T13:52:37+00:00",
- "registry_commit": "e2b6258ff67b92aa127d0f10284fddad5a5a6cd6",
+ "generated_at": "2026-12-23T13:36:52+00:00",
+ "registry_commit": "eb19bb951978e27e2304db8453628a4905a2febf",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
@@ -179,7 +179,8 @@
     "https://aura-api.palamar.io",
     "https://aura.api.srv.stakr.space",
     "https://aura-api.noders.services",
-    "https://aura-api.polkachu.com"
+    "https://aura-api.polkachu.com",
+    "https://aura.api.m.anode.team"
    ],
    "explorer": "https://aurascan.io",
    "route": "direct",
@@ -245,7 +246,8 @@
     "https://rest.getbze.com",
     "https://rest-1.getbze.com",
     "https://rest-2.getbze.com",
-    "https://beezee_mainnet_api.chain.whenmoonwhenlambo.money"
+    "https://beezee_mainnet_api.chain.whenmoonwhenlambo.money",
+    "https://beezee.api.m.anode.team"
    ],
    "explorer": "https://ping.pub/beezee",
    "route": "direct",
@@ -893,7 +895,8 @@
     "https://haqq-api.noders.services",
     "https://haqq.api.m.stavr.tech",
     "https://haqq.api.onenov.xyz",
-    "https://haqq-api.polkachu.com"
+    "https://haqq-api.polkachu.com",
+    "https://haqq.api.m.anode.team"
    ],
    "explorer": "https://mintscan.io/haqq/",
    "route": "direct",
@@ -953,7 +956,8 @@
     "https://rest.lavenderfive.com:443/impacthub",
     "https://ixo.ibs.team/api",
     "https://ixo-api.bluestake.net",
-    "https://impacthub_mainnet_api.chain.whenmoonwhenlambo.money"
+    "https://impacthub_mainnet_api.chain.whenmoonwhenlambo.money",
+    "https://ixo.api.m.anode.team"
    ],
    "explorer": "https://explorer.ixo.earth/ixo",
    "route": "direct",
@@ -1344,7 +1348,8 @@
     "https://lava-mainnet-api.shazoes.xyz",
     "https://lava-api.linknode.org",
     "https://lava-api.polkachu.com",
-    "https://lava-mainnet-api.crouton.digital"
+    "https://lava-mainnet-api.crouton.digital",
+    "https://lava.api.m.anode.team"
    ],
    "explorer": "https://explorer.finteh.org/lava",
    "route": "direct",
@@ -1716,7 +1721,8 @@
     "https://orai-rest.owallet.io",
     "https://oraichain-mainnet-api.itrocket.net",
     "https://orai-api.polkachu.com",
-    "https://oraichain-api.kynraze.com"
+    "https://oraichain-api.kynraze.com",
+    "https://oraichain.api.m.anode.team"
    ],
    "explorer": "https://mintscan.io/oraichain/",
    "route": "direct",
@@ -1758,7 +1764,8 @@
     "https://api.osmosis.citizenweb3.com",
     "https://osmosis.api.pocket.network",
     "https://osmosis.rpc.uquad.org:443",
-    "https://osmosis-mainnet-api.crouton.digital"
+    "https://osmosis-mainnet-api.crouton.digital",
+    "https://osmosis.api.m.anode.team"
    ],
    "explorer": "https://ezstaking.app/osmosis",
    "route": "direct",
@@ -1914,7 +1921,8 @@
     "https://public.stakewolle.com/cosmos/persistence/rest",
     "https://xprt-rest.antrixy.org",
     "https://persistence-api.stake-town.com",
-    "https://persistence.api.pocket.network"
+    "https://persistence.api.pocket.network",
+    "https://persistence.api.m.anode.team"
    ],
    "explorer": "https://www.mintscan.io/persistence",
    "route": "direct",
@@ -1993,7 +2001,8 @@
     "https://provenance-api.panthea.eu",
     "https://provenance.api.pocket.network",
     "https://provenance-api.polkachu.com",
-    "https://provenance-api.kleomedes.network"
+    "https://provenance-api.kleomedes.network",
+    "https://provenance.api.m.anode.team"
    ],
    "explorer": "https://zonescan.io/provenance",
    "route": "direct",
