@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T14:54:42+00:00",
- "registry_commit": "eb19bb951978e27e2304db8453628a4905a2febf",
+ "generated_at": "2026-12-30T14:08:00+00:00",
+ "registry_commit": "9c935acb99dcd7deb4196182e0bb299618fe1f63",
  "inj_usdc_base": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
  "noble_rest": [
   "https://rest.cosmos.directory/noble",
